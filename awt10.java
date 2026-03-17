@@ -1,0 +1,113 @@
+import java.awt.*;
+
+class Form {
+    public static void main(String arg[]) {
+
+        Frame f = new Frame();
+        f.setTitle("Registration Form");
+        f.setSize(600, 850);
+        f.setLayout(null);
+        f.setBackground(new Color(200, 240, 250)); 
+        f.setVisible(true);
+        Label l1 = new Label("Placement Registration");
+        l1.setBounds(120, 40, 260, 40);
+        l1.setBackground(new Color(200, 220, 255));
+        l1.setForeground(new Color(25, 25, 112));
+        f.add(l1);
+        Label l2 = new Label("First Name");
+        l2.setBounds(100, 100, 120, 30);
+        l2.setBackground(new Color(240, 240, 240));
+        f.add(l2);
+        TextField t1 = new TextField(20);
+        t1.setBounds(300, 100, 140, 30);
+        t1.setBackground(Color.WHITE);
+        f.add(t1);
+        Label l3 = new Label("Last Name");
+        l3.setBounds(100, 150, 120, 30);
+        l3.setBackground(new Color(240, 240, 240));
+        f.add(l3);
+        TextField t2 = new TextField(20);
+        t2.setBounds(300, 150, 140, 30);
+        t2.setBackground(Color.WHITE);
+        f.add(t2);
+        Label l4 = new Label("Gender");
+        l4.setBounds(100, 200, 120, 30);
+        l4.setBackground(new Color(240, 240, 240));
+        f.add(l4);
+        CheckboxGroup cg = new CheckboxGroup();
+        Checkbox g1 = new Checkbox("Male", cg, true);
+        Checkbox g2 = new Checkbox("Female", cg, false);
+        Checkbox g3 = new Checkbox("Others", cg, false);
+        g1.setBounds(300, 200, 60, 30);
+        g2.setBounds(360, 200, 80, 30);
+        g3.setBounds(450, 200, 80, 30);
+        g1.setBackground(new Color(230, 240, 250));
+        g2.setBackground(new Color(230, 240, 250));
+        g3.setBackground(new Color(230, 240, 250));
+        f.add(g1);
+        f.add(g2);
+        f.add(g3);
+        Label l5 = new Label("Date Of Birth");
+        l5.setBounds(100, 250, 120, 30);
+        l5.setBackground(new Color(240, 240, 240));
+        f.add(l5);
+        Choice month = new Choice();
+        month.add("January");
+        month.add("February");
+        month.add("March");
+        month.add("April");
+        month.add("May");
+        month.add("June");
+        month.add("July");
+        month.add("August");
+        month.add("September");
+        month.add("October");
+        month.add("November");
+        month.add("December");
+        month.setBounds(300, 250, 80, 30);
+        month.setBackground(Color.WHITE);
+        f.add(month);
+        Choice day = new Choice();
+        for (int i = 1; i <= 31; i++) {
+            day.add("" + i);
+        }
+        day.setBounds(390, 250, 50, 30);
+        day.setBackground(Color.WHITE);
+        f.add(day);
+        Choice year = new Choice();
+        for (int i = 2000; i <= 2010; i++) {
+            year.add("" + i);
+        }
+        year.setBounds(450, 250, 60, 30);
+        year.setBackground(Color.WHITE);
+        f.add(year);
+        Label l6 = new Label("Location");
+        l6.setBounds(100, 300, 120, 30);
+        l6.setBackground(new Color(240, 240, 240));
+        f.add(l6);
+        TextField t3 = new TextField(50);
+        t3.setBounds(300, 300, 140, 30);
+        t3.setBackground(Color.WHITE);
+        f.add(t3);
+        Label l7 = new Label("Courses");
+        l7.setBounds(100, 350, 120, 30);
+        l7.setBackground(new Color(240, 240, 240));
+        f.add(l7);
+        Checkbox cb1 = new Checkbox("BCA");
+        Checkbox cb2 = new Checkbox("Bsc.AI & DS");
+        cb1.setBounds(300, 350, 120, 30);
+        cb2.setBounds(300, 380, 120, 30);
+        cb1.setBackground(new Color(230, 240, 250));
+        cb2.setBackground(new Color(230, 240, 250));
+        f.add(cb1);
+        f.add(cb2);
+        Button b1 = new Button("Save");
+        Button b2 = new Button("Cancel");
+        b1.setBounds(120, 450, 120, 40);
+        b2.setBounds(280, 450, 120, 40);
+        b1.setBackground(new Color(170, 220, 170));
+        b2.setBackground(new Color(220, 180, 180)); 
+        f.add(b1);
+        f.add(b2);
+    }
+}
